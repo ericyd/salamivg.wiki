@@ -1,3 +1,7 @@
+## Getting started
+
+Please check out the [Getting Started page](https://github.com/ericyd/salamivg/wiki/Getting-Started)!
+
 ## Guide
 
 If you prefer to just dive in with some examples, please see [the README](https://github.com/ericyd/salamivg/blob/5f36b2af45cad2796f220dfa300afa748d6fc274/README.md#examples) for some example scripts and outputs. This guide is intended to give a high-level overview of how to use some specific features of SalamiVG.
