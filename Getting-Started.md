@@ -69,7 +69,7 @@ This time we'll build the script piecemeal so we can discuss the relevant parts 
 import { renderSvg, randomSeed, randomInt, random, createRng } from '@salamivg/core'
 ```
 
-We'll need three base components for our "random circles" sketch:
+We'll need a few base components for our "random circles" sketch:
 
 * `renderSvg`, discussed above
 * `randomSeed`, a function which generates an integer string which can be used to see an Rng (a pseudo-random number generator (_do not use for cryptographic purposes_))
