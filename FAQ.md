@@ -20,7 +20,7 @@ SalamiVG has basically none of these. However, SalamiVG takes a different approa
 
 ## Why not [svg.js](https://www.npmjs.com/package/svg.js) or [Raphaël](https://www.npmjs.com/package/raphael)?
 
-Most importantly, these libraries have a different focus from SalamiVG: while [svg.js](https://www.npmjs.com/package/svg.js) and [Raphaël](https://www.npmjs.com/package/raphael) are both general-purpose SVG creation/manipulation/animation libraries with a focus on usage within an HTML document, SalamiVG is focused on creative coding and art. That means it ships with things like a 2D noise function, a seed-able pseudo-random number generator, and classes that focus on spatial relationships rather than user-oriented features like animations. SalamiVG also ships with some useful wrappers to make it easy to quickly iterate on a sketch, which is the most satisfying part of creative coding.
+Most importantly, these libraries have a different focus from SalamiVG: while [svg.js](https://www.npmjs.com/package/svg.js) and [Raphaël](https://www.npmjs.com/package/raphael) are both general-purpose SVG creation/manipulation/animation libraries with a focus on usage within an HTML document, SalamiVG is focused on creative coding and art. That means it ships with things like a 2D noise function, a seed-able pseudo-random number generator, linear interpolation, mixable colors, and classes that focus on spatial relationships rather than user-oriented features like animations. SalamiVG also ships with some useful wrappers to make it easy to quickly iterate on a sketch, which is the most satisfying part of creative coding.
 
 I've never used svg.js or Raphaël, and they both look like pretty robust libraries. There are some key differences that might suit different use cases:
 
