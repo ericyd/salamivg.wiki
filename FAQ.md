@@ -18,19 +18,17 @@ SalamiVG has basically none of these. However, SalamiVG takes a different approa
 2. Complete TypeScript type declaration files shipped with the library. SalamiVG believes that type hints provide a substantially better developer experience by providing hints to the developer in their editor, rather than having to bounce between their editor and external documentation. Of course there are [community-supported types for p5](https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/p5), but that's yet another lib you have to install with no strict guarantee that the types actually align with the functions.
 3. An extremely narrow focus on writing SVG files to disk. If you need to do 3D work, interact with multimedia like sound or video, or you want to write shaders for WebGL, then p5 is unequivocally your better option. However, if you just want to write simple SVGs on your machine, then SalamiVG is a much simpler option with a significantly reduced footprint. Less features = faster to deeply understand the library.
 
-## Why not [svg.js](https://www.npmjs.com/package/svg.js)?
+## Why not [svg.js](https://www.npmjs.com/package/svg.js) or [Raphaël](https://www.npmjs.com/package/raphael)?
 
-I've never used [svg.js](https://www.npmjs.com/package/svg.js), and it looks like a pretty robust library. There are some key differences that might suit different use cases:
+Most importantly, these libraries have a different focus from SalamiVG: while [svg.js](https://www.npmjs.com/package/svg.js) and [Raphaël](https://www.npmjs.com/package/raphael) are both general-purpose SVG creation/manipulation/animation libraries with a focus on usage within an HTML document, SalamiVG is focused on creative coding and art. That means it ships with things like a 2D noise function, a seed-able pseudo-random number generator, and classes that focus on spatial relationships rather than user-oriented features like animations. SalamiVG also ships with some useful wrappers to make it easy to quickly iterate on a sketch, which is the most satisfying part of creative coding.
 
-1. svg.js appears to be intended to be used inside an HTML document. This would probably be better for a live coding experience or if you wanted to integrate the library with a web page or app. In contrast, SalamiVG does not have a concept of a DOM or an HTML page, it just writes basic SVG strings to a file. ([Yes, I recognize there is a ["Pure SVG" example](https://svgjs.dev/docs/3.0/getting-started/#pure-svg) right on the front page of the svg.js Getting Started guide. Writing your entire script inside a CDATA tag seems horrible to me, but obviously this is a personal opinion.)
-2. svg.js has support for a bunch of things that SalamiVG doesn't know or care about, like animations and event listeners.
-3. svg.js appears to have a more robust standard lib, meaning it can almost certainly do more than SalamiVG. For most people, svg.js will probably be a better option.
+I've never used svg.js or Raphaël, and they both look like pretty robust libraries. There are some key differences that might suit different use cases:
 
-## Why not [Raphaël](https://www.npmjs.com/package/raphael)?
+1. svg.js and Raphaël both appear to be intended to be used inside an HTML document. This would probably be better for a live coding experience or if you wanted to integrate the library with a web page or app. In contrast, SalamiVG does not have a concept of a DOM or an HTML page, it just writes basic SVG strings to a file. ([Yes, I recognize there is a ["Pure SVG" example](https://svgjs.dev/docs/3.0/getting-started/#pure-svg) right on the front page of the svg.js Getting Started guide. Writing your entire script inside a CDATA tag seems horrible to me, but obviously this is a personal opinion.)
+2. svg.js and Raphaël have support for a bunch of things that SalamiVG doesn't know or care about, like animations and event listeners.
+3. svg.js and Raphaël appear to have a more robust standard lib, meaning they can almost certainly do more than SalamiVG. For most people, svg.js or Raphaël will probably be a better option.
 
-Similar to svg.js, [Raphaël](https://www.npmjs.com/package/raphael) is primarily intended for a browser environment. Also like svg.js, it has a much more robust standard lib than SalamiVG. Also like svg.js, it includes support for many things that SalamiVG doesn't care about, like events and animations.
-
-There is a theme emerging in these library comparisons: there are lots of libraries out there that are more mature and have a wider feature set than SalamiVG. SalamiVG fills a very small niche which is basically people who:
+SalamiVG might be a better option for people who:
 
 1. Do not care about running the examples live in a browser
 2. Do not care about any multimedia or animation
@@ -48,6 +46,8 @@ There is a theme emerging in these library comparisons: there are lots of librar
     * OPENRNDR is written in Kotlin and runs on the JVM. SalamiVG is written in JavaScript and runs in (primarily) Node.js
     * OPENRNDR is an extremely mature library that can render to raster images or SVG. SalamiVG is a very young library that can only render to SVG.
     * OPENRNDR is a complete batteries-included library. SalamiVG has a lot of rough edges and is probably missing some important features (though you may be able to supplement with npm packages).
+* [PixiJS](https://pixijs.com/)
+    * PixiJS targets WebGL, whereas SalamiVG targets SVG. These two media types share very little in common and therefore the libraries share very little in common. If you're having trouble choosing between them, you may need to first ask more fundamental questions about what you're trying to accomplish.
 * Other JS libs
     * There are detailed comparisons to [p5.js](https://www.npmjs.com/package/p5), [svg.js](https://www.npmjs.com/package/svg.js), and [Raphaël](https://www.npmjs.com/package/raphael) higher up in this document.
 
