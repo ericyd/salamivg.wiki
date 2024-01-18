@@ -283,6 +283,8 @@ There are a few important notes about our changes
 
 ## Next steps
 
+Take a look at [the guide](https://github.com/ericyd/salamivg/wiki/) to learn more about some concepts behind SalamiVG.
+
 Check out some examples in my [personal generative art repo](https://github.com/ericyd/generative-art/tree/975278dd14cc46fed8c02fdbb16527bbc78423b1/homegrown-svg/sketch) to see more ways that SalamiVG can be used for creative coding!
 
 Please
