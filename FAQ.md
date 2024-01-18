@@ -24,7 +24,7 @@ Most importantly, these libraries have a different focus from SalamiVG: while [s
 
 I've never used svg.js or Raphaël, and they both look like pretty robust libraries. There are some key differences that might suit different use cases:
 
-1. svg.js and Raphaël both appear to be intended to be used inside an HTML document. This would probably be better for a live coding experience or if you wanted to integrate the library with a web page or app. In contrast, SalamiVG does not have a concept of a DOM or an HTML page, it just writes basic SVG strings to a file. ([Yes, I recognize there is a ["Pure SVG" example](https://svgjs.dev/docs/3.0/getting-started/#pure-svg) right on the front page of the svg.js Getting Started guide. Writing your entire script inside a CDATA tag seems horrible to me, but obviously this is a personal opinion.)
+1. svg.js and Raphaël both appear to be intended to be used inside an HTML document. This would probably be better for a live coding experience or if you wanted to integrate the library with a web page or app. In contrast, SalamiVG does not have a concept of a DOM or an HTML page, it just writes basic SVG strings to a file. (Yes, I recognize there is a ["Pure SVG" example](https://svgjs.dev/docs/3.0/getting-started/#pure-svg) right on the front page of the svg.js Getting Started guide. Writing your entire script inside a CDATA tag seems horrible to me, but obviously this is a personal opinion.)
 2. svg.js and Raphaël have support for a bunch of things that SalamiVG doesn't know or care about, like animations and event listeners.
 3. svg.js and Raphaël appear to have a more robust standard lib, meaning they can almost certainly do more than SalamiVG. For most people, svg.js or Raphaël will probably be a better option.
 
