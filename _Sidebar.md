@@ -1,0 +1,9 @@
+- [Home](https://github.com/ericyd/salamivg/wiki)
+    - [Core concepts](https://github.com/ericyd/salamivg/wiki#core-concepts)
+- [Getting Started](https://github.com/ericyd/salamivg/wiki/Getting-Started)
+- Guide
+    - [Colors](https://github.com/ericyd/salamivg/wiki/Colors)
+    - [Components, aka Tags](https://github.com/ericyd/salamivg/wiki/Components)
+    - [Data Structures](https://github.com/ericyd/salamivg/wiki/Data-Structures)
+- [FAQ](https://github.com/ericyd/salamivg/wiki/FAQ)
+- [Gallery](https://github.com/ericyd/salamivg/wiki/Gallery)
