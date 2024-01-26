@@ -32,8 +32,8 @@ Floats are a pain sometimes. If you don't need 20 decimals of precision on your 
 ```js
 import { svg } from '@salamivg/core'
 
-svg({}, root => {
-  root.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
+svg({}, it => {
+  it.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
 }).render()
 ```
 
@@ -50,9 +50,9 @@ Compared to
 ```js
 import { svg } from '@salamivg/core'
 
-svg({}, root => {
-  root.numericPrecision = 3 // sets precision to 3 decimal places
-  root.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
+svg({}, it => {
+  it.numericPrecision = 3 // sets precision to 3 decimal places
+  it.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
 }).render()
 ```
 
@@ -86,9 +86,9 @@ A special feature of the SVG builder is that it can optionally return a callback
 ```js
 let seed = randomSeed()
 
-renderSvg({ loopCount: 10, ...config }, (svg) => {
+renderSvg({ loopCount: 10 }, (svg) => {
   const rng = createRng(seed)
-  console.log(rng()) // => some number in range [0, 1]
+  console.log(rng()) // => some number in range [0, 1)
 
   // this callback will run 10 times; once after each render loop
   return () => {
