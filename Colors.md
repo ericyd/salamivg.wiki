@@ -55,16 +55,16 @@ The easiest way to create a mixable spectrum of colors is with the `ColorSequenc
 
 There are basically two ways to instantiate a `ColorSequence`:
 
-1. If you want an evenly-spaced spectrum of colors, you can call `ColorSequence.fromHexes()` which takes an array of hex strings and spaces them evenly along the `ColorSequence`.
-2. If you want control over where colors are spaced in your sequence, you can use the `ColorSequence` constructor to pass pairs of "ColorStops", e.g. `new ColorSequence([[0, ColorRgb.fromHex('#000')], [0.8, ColorRgb.fromHex('#eda')], [1, ColorRgb.fromHex('#fff')]])`
+1. If you want an evenly-spaced spectrum of colors, you can call `ColorSequence.fromColors()` which takes an array of colors (hex strings, `ColorRgb` instances, or `ColorHsl` instances) and spaces them evenly along the `ColorSequence`.
+2. If you want control over where colors are spaced in your sequence, you can use the `ColorSequence` constructor to pass pairs of "ColorStops", e.g. `new ColorSequence([[0, '#000'], [0.8, ColorRgb.fromHex('#eda')], [1, new ColorHsl(0, 0, 1)]])`
 
-Once you have a `ColorSequence` instance, you can mix the colors together with the `at()` method, which takes a value in the range [0, 1]. For example:
+Once you have a `ColorSequence` instance, you can mix the colors together with the `at()` method, which takes a value in the range [0, 1] and returns a `ColorHsl` instance. For example:
 
 ```js
-const sequence = ColorSequence.fromHexes(['#3b9', '#a92', '#eda'])
-sequence.at(0)   // returns a ColorRgb instance equivalent to '#3b9'
-sequence.at(0.5) // returns a ColorRgb instance equivalent to '#a92'
-sequence.at(1)   // returns a ColorRgb instance equivalent to '#eda'
+const sequence = ColorSequence.fromColors(['#3b9', '#a92', '#eda'])
+sequence.at(0)   // returns a ColorHsl instance equivalent to '#3b9'
+sequence.at(0.5) // returns a ColorHsl instance equivalent to '#a92'
+sequence.at(1)   // returns a ColorHsl instance equivalent to '#eda'
 ```
  
 ## Linear gradients
