@@ -3,6 +3,18 @@ This is a (hopefully) exhaustive list of the components available in SalamiVG.
 > [!NOTE]
 > Some SalamiVG documentation refers to "Tags" as "Components". If one were to nitpick, a "Component" would probably refer to the class (e.g. `Rectangle`) whereas the "Tag" would refer to the SVG tag (e.g. `<rect>`), but we are not perfect and use the two terms interchangeably.
 
+* [Tag](#tag)
+* [Circle](#circle)
+* [Defs](#defs)
+* [Hexagon](#hexagon)
+* [LineSegment](#linesegment)
+* [LinearGradient](#lineargradient)
+* [Path](#path)
+* [Polygon](#polygon)
+* [Polyline](#polyline)
+* [Rectangle](#rectangle)
+* [Svg](#svg)
+
 ## Tag
 
 `Tag` is the base class that all other components extend. You probably will never need to instantiate a `Tag` yourself, but it is available if there's a tag you need and it isn't included in SalamiVG.
