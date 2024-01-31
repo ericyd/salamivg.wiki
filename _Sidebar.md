@@ -3,7 +3,7 @@
 - [Getting Started](https://github.com/ericyd/salamivg/wiki/Getting-Started)
 - Guide
     - [Colors](https://github.com/ericyd/salamivg/wiki/Colors)
-    - [Components, aka Tags](https://github.com/ericyd/salamivg/wiki/Components)
+    - [Tags (aka Components)](https://github.com/ericyd/salamivg/wiki/Tags)
     - [Data Structures](https://github.com/ericyd/salamivg/wiki/Data-Structures)
     - [Math](https://github.com/ericyd/salamivg/wiki/Math)
     - [Random](https://github.com/ericyd/salamivg/wiki/Random)
