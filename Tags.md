@@ -3,6 +3,9 @@ This is a (hopefully) exhaustive list of the components available in SalamiVG.
 > [!NOTE]
 > Some SalamiVG documentation refers to "Tags" as "Components". If one were to nitpick, a "Component" would probably refer to the class (e.g. `Rectangle`) whereas the "Tag" would refer to the SVG tag (e.g. `<rect>`), but we are not perfect and use the two terms interchangeably.
 
+* [Core concepts](#core-concepts)
+    * [Style inheritance](#style-inheritance)
+    * [Numeric precision](#numeric-precision)
 * [Tag](#tag)
 * [Circle](#circle)
 * [Defs](#defs)
@@ -14,6 +17,64 @@ This is a (hopefully) exhaustive list of the components available in SalamiVG.
 * [Polyline](#polyline)
 * [Rectangle](#rectangle)
 * [Svg](#svg)
+
+## Core concepts
+
+Tags are the heart of SVGs, so they is also the heart of this library. Tags always have a `render()` method which always returns a string representation of the tag. Strings are the primary intended output of the library: the actual visual rendering must happen in a program that can render SVGs such as a browser.
+
+#### Style inheritance
+
+Tags can have child tags. For example, the root `<svg>` tag will have child tags to define the shapes in the SVG. When child tags are added, there are a few special attributes that get inherited automatically:
+
+* `fill`
+* `stroke`
+* `stroke-width`
+
+This allows for some simplified patterns to declare visual styles for multiple elements, e.g.
+
+```js
+svg.fill = '#45abf8'
+svg.circle(c) // automatically gets `fill="#45abf8"` attribute added
+```
+
+### Numeric precision
+
+Floats are a pain sometimes. If you don't need 20 decimals of precision on your SVG attributes, you can set the `svg.numericPrecision` property to some lower value such as `3`. This will result in automatically clipping decimal values to this level of precision. For example:
+
+```js
+import { svg } from '@salamivg/core'
+
+svg({}, it => {
+  it.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
+}).render()
+```
+
+Renders:
+
+```svg
+<svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100">
+  <rect x="3.141592653589793" y="3.141592653589793" width="0.6931471805599453" height="0.6931471805599453"></rect>
+</svg>
+```
+
+Compared to
+
+```js
+import { svg } from '@salamivg/core'
+
+svg({}, it => {
+  it.numericPrecision = 3 // sets precision to 3 decimal places
+  it.rect({ x: Math.PI, y: Math.PI, width: Math.LN2, height: Math.LN2 })
+}).render()
+```
+
+Which renders:
+
+```svg
+<svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100" height="100">
+  <rect x="3.142" y="3.142" width="0.693" height="0.693"></rect>
+</svg>
+```
 
 ## Tag
 
