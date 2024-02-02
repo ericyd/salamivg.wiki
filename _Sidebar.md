@@ -1,5 +1,4 @@
-- [Home](https://github.com/ericyd/salamivg/wiki)
-- [Getting Started](https://github.com/ericyd/salamivg/wiki/Getting-Started)
+- [Getting Started](https://github.com/ericyd/salamivg/wiki)
 - Guide
     - [Rendering sketches](https://github.com/ericyd/salamivg/wiki/Rendering-sketches)
     - [Colors](https://github.com/ericyd/salamivg/wiki/Colors)
