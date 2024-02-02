@@ -1,5 +1,4 @@
 - [Home](https://github.com/ericyd/salamivg/wiki)
-    - [Core concepts](https://github.com/ericyd/salamivg/wiki#core-concepts)
 - [Getting Started](https://github.com/ericyd/salamivg/wiki/Getting-Started)
 - Guide
     - [Rendering sketches](https://github.com/ericyd/salamivg/wiki/Rendering-sketches)
