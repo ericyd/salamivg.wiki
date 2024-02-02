@@ -2,6 +2,7 @@
     - [Core concepts](https://github.com/ericyd/salamivg/wiki#core-concepts)
 - [Getting Started](https://github.com/ericyd/salamivg/wiki/Getting-Started)
 - Guide
+    - [Rendering sketches](https://github.com/ericyd/salamivg/wiki/Rendering-sketches)
     - [Colors](https://github.com/ericyd/salamivg/wiki/Colors)
     - [Tags (aka Components)](https://github.com/ericyd/salamivg/wiki/Tags)
     - [Data Structures](https://github.com/ericyd/salamivg/wiki/Data-Structures)
