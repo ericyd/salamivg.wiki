@@ -10,6 +10,7 @@ Returns the hypothenuse of a right triangle where origin is at `(0, 0)` and the 
 Examples:
 
 - `hypot(3, 4) === 5`
+- `vec2(3, 4).length() === hypoth(3, 4)`
 
 # `isWithin`
 
