@@ -51,7 +51,7 @@ You should see something similar to this printed to your console:
     * `loopCount` controls how many times the sketch runs. Running more than once is probably only necessary if you are either:
         1. iteratively building up some global state which doesn't reset between renders, or
         2. using some type of random generator which will produce slightly different results between each sketch. In this case, multiple renders can be fun to generate all at once and compare the output.
-    * `openEveryFrame` controls whether or not SalamiVG attempts to open the SVG it just generated, using your system's `open` command. This will typically open the SVG in a browser, but can be configured on a per-system basis. Windows might not work, please open an issue if this is important to you.
+    * `openEveryFrame` controls whether or not SalamiVG attempts to open the SVG it just generated, using your system's `open` command. This will typically open the SVG in a browser, but can be configured on a per-system basis.
 * `renderSvg(config, (svg) => { ... }` does all of the following:
     1. builds an SVG using the builder callback
     2. renders the SVG to a string
