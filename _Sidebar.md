@@ -7,6 +7,7 @@
     - [Math](https://github.com/ericyd/salamivg/wiki/Math)
     - [Random](https://github.com/ericyd/salamivg/wiki/Random)
     - [Vector2](https://github.com/ericyd/salamivg/wiki/Vector2)
+    - [Utilities](https://github.com/ericyd/salamivg/wiki/Utilities)
     - [Oscillator Noise](https://github.com/ericyd/salamivg/wiki/Oscillator-Noise)
 - [FAQ](https://github.com/ericyd/salamivg/wiki/FAQ)
 - [Gallery](https://github.com/ericyd/salamivg/wiki/Gallery)
