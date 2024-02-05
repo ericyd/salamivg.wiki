@@ -82,4 +82,20 @@ for (const [position, isFilled] of grid) {
 
 ## Fractalized Line
 
-TODO
+`FractalizedLine` is a weird name for a line which has been recursively subdivided, where the midpoint of each subdivision is offset perpendicular to the line's orientation by a random amount. This can create "noisy" lines with some interesting shapes! The idea of this data structure was inspired by [this rectangleworld blog post](http://rectangleworld.com/blog/archives/462); the algorithmic content has been removed from that post but this data structure lives on.
+
+The idea of a "fractalized line" is this: start with a list of points (at least 2), and then add noise to the line recursively by subdividing and offsetting the midpoints. Here's an example:
+
+```js
+const rng = createRng()
+const points = [vec2(0, 0), vec2(svg.width, svg.height)]
+const line = new FractalizedLine(points, rng)
+svg.path(line.perpendicularSubdivide(10, 0.25).path())
+```
+
+The `perpendicularSubdivide` method is the primary useful method on the `FractalizedLine` class. After the subdivision occurs, you can access the raw `points: Vector2[]` property, or use the `path()` method to return an instance of the `Path` component.
+
+`perpendicularSubdivide` takes 2 arguments:
+
+- `subdivisionCount: number` (Required): The number of times the line should be subdivided. Remember this is recursive, so if a line starts with 2 points and is subdivided 3 times, the resulting line will have 9 points: the first subdivision will result in a line with 3 points (add 1 midpoint), the next subdivision will result in 5 points (add 1 midpoint for each of the 2 segments), and the final subdivision will result in 9 points (add 1 midpoint for each of the 4 segments).
+- `offsetPercentage: number` (Default: 0.5): This defines how large the perpendicular offset can be when subdivisions occur. The maximum magnitude of offset is defined as the `offsetPercentage` times half the segment length.
