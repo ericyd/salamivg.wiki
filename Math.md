@@ -46,7 +46,7 @@ Examples:
 
 `angleOfVertex(a: Vector2, b: Vector2, c: Vector2): Radians`
 
-Three vertices define an angle. The vertex of the angle is `b`. Points `a` and `c` are the two end points.
+Three points define an angle. The vertex of the angle is `b`. Points `a` and `c` are the two end points.
 
 Examples:
 
