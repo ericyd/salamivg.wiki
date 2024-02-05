@@ -1,7 +1,7 @@
 SalamiVG ships with some math-y functions
 
 
-# `hypot`
+## `hypot`
 
 `hypot(x: number, y: number): number`
 
@@ -12,7 +12,7 @@ Examples:
 - `hypot(3, 4) === 5`
 - `vec2(3, 4).length() === hypoth(3, 4)`
 
-# `isWithin`
+## `isWithin`
 
 `isWithin(min: number, max: number, value: number): boolean`
 
@@ -22,7 +22,7 @@ Examples:
 
 - `isWithin(2.001, 1.998, 1.999) === true`
 
-# `isWithinError`
+## `isWithinError`
 
 `isWithinError(target: number, error: number, value: number): boolean`
 
@@ -32,7 +32,7 @@ Examples:
 
 - `isWithinError(2, 0.002, 1.999) === true`
 
-# `smallestAngularDifference`
+## `smallestAngularDifference`
 
 `smallestAngularDifference(angle1: Radians, angle2: Radians): Radians`
 
@@ -43,7 +43,7 @@ Examples:
 - `smallestAngularDifference(2 * Math.PI - 0.05, 0.05) === 0.1`
 - `smallestAngularDifference(-Math.PI - 0.05, Math.PI + 0.05) === 0.1`
 
-# `angleOfVertex`
+## `angleOfVertex`
 
 `angleOfVertex(a: Vector2, b: Vector2, c: Vector2): Radians`
 
@@ -53,7 +53,7 @@ Examples:
 
 - `angleOfVertex(vec2(2, 0), vec2(0, 0), vec2(4, 4)) === Math.PI / 4`
 
-# `haveSameSign`
+## `haveSameSign`
 
 `haveSameSign(a: number, b: number): boolean`
 
@@ -64,7 +64,7 @@ Examples:
 - `haveSameSign(1, 2) === true`
 - `haveSameSign(1, -2) === false`
 
-# `toFixedPrecision`
+## `toFixedPrecision`
 
 `toFixedPrecision(value: number, precision: number): number`
 
