@@ -47,6 +47,6 @@ The config object accepts many properties. In addition to controlling the render
 Here are the config options specific to the render loop:
 
 - `loopCount: number` (Default: `1`): The number of times you want the loop to run. After this number of loops, the program will exit.
-- `openEveryFrame: boolean` (Default: `true`): When `true`, will open every rendered SVG iteration in your browser using the system `open` function. The `open` function might not work on Windows, please open an issue if this is important to you.
+- `openEveryFrame: boolean` (Default: `true`): When `true`, will open every rendered SVG iteration in your browser using the system `open` function, or `start` if on Windows.
 - `logFilename: boolean` (Default: `true`): When `true`, logs the rendered file name to the console after each iteration. Only useful for quickly identifying which files were just written to disk.
 - `renderDirectory: string` (Default: `screenshots`): The directory (relative to the project root) at which files should be written to disk.
