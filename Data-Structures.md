@@ -1,3 +1,8 @@
+## Contents
+
+- [Grid](#grid)
+- [Fractalized Line](#fractalized-line)
+
 ## Grid
 
 The `Grid` data structure has two intended uses:
