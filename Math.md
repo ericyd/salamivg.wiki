@@ -5,7 +5,7 @@ SalamiVG ships with some math-y functions
 
 `hypot(x: number, y: number): number`
 
-Returns the hypothenuse of a right triangle where origin is at `(0, 0)` and the corner is at `(x, y)`. This is equivalent to the Euclidian length of the vector, e.g. `vec2(x, y).length() === hypoth(x, y)`
+Returns the hypothenuse of a right triangle where origin is at `(0, 0)` and the corner is at `(x, y)`. This is equivalent to the Euclidean length of the vector, e.g. `vec2(x, y).length() === hypoth(x, y)`
 
 Examples:
 
