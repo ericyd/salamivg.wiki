@@ -64,6 +64,56 @@ SalamiVG might be a better option for people who:
 * Can't even create real DOM elements, just writes a string and delegates rendering to a browser
 * Limited feature set
 
+## Do you support Deno or Bun?
+
+> [!NOTE]
+> While Deno and Bun should mostly "just work", they are not officially supported. Please open an issue if this is blocking you from enjoying SalamiVG.
+
+The core library works with Deno or Bun, as it does not use any Node internals or npm dependencies. **_However_**, the `renderSvg()` function, which is used extensively in the documentation and examples, will **not** work with Deno or Bun. If you want to use this library with either runtime, you will need to write your own functions to write the SVG string to a file.
+
+### Deno example
+
+```js
+// sketch.js
+import { svg } from 'https://github.com/ericyd/salamivg/raw/main/lib/index.js'
+
+const drawing = svg({ width: 100, height: 100 }, it => {
+  it.circle({ x: 50, y: 50, radius: 50, fill: '#c55' })
+}).render()
+
+await Deno.writeTextFile("my.svg", drawing);
+```
+
+Then run
+
+```shell
+deno run --allow-write sketch.js
+open my.svg
+```
+
+### Bun example
+
+```js
+// sketch.js
+import { svg } from '@salamivg/core'
+
+const drawing = svg({ width: 100, height: 100 }, it => {
+  it.circle({ x: 50, y: 50, radius: 50, fill: '#c55' })
+}).render()
+
+await Bun.write('my.svg', drawing);
+```
+
+Then run
+
+```shell
+bun install @salamivg/core
+bun sketch.js
+open my.svg
+```
+
+Please open an issue if you'd like better Deno/Bun support.
+
 ## I'd love to contribute to SalamiVG! How can I do that?
 
 **_Hahahahahahahaha!!!_** Good one! 🤣 Remember, this is page is for **_frequently_** asked questions.
