@@ -114,6 +114,10 @@ open my.svg
 
 Please open an issue if you'd like better Deno/Bun support.
 
+## Why is this written in JavaScript if TypeScript is a priority?
+
+TypeScript is used for typechecking the library, and generating type declaration files for all classes and functions. This improves the developer experience by providing type hints as documentation. However, the actual code is written in JavaScript with JSDocs. This was inspired by the SvelteKit team ([source 1](https://devclass.com/2023/05/11/typescript-is-not-worth-it-for-developing-libraries-says-svelte-author-as-team-switches-to-javascript-and-jsdoc/), [source 2](https://github.com/sveltejs/kit/discussions/4429)) and it provides a lot of benefits such as reducing build tooling and speeding up test execution. In addition, shipping human-readable JS files means that it's much easier for a library user to modify the files locally, which can be a great way to lead to experimentation and PRs!
+
 ## I'd love to contribute to SalamiVG! How can I do that?
 
 **_Hahahahahahahaha!!!_** Good one! 🤣 Remember, this is page is for **_frequently_** asked questions.
