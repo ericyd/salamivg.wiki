@@ -2,6 +2,9 @@ The root of all that is good!
 
 `Vector2` is a supremely useful class to represent a 2D Cartsian point in space. Here are a list of methods and properties.
 
+> [!NOTE]
+> As of v1.1.0, SalamiVG also includes a `Vector3` class with an extremely similar interface to `Vector2`
+
 ## Constructor
 
 `constructor(x: number, y: number)`
