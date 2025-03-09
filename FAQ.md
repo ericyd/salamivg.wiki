@@ -64,10 +64,13 @@ SalamiVG might be a better option for people who:
 * Can't even create real DOM elements, just writes a string and delegates rendering to a browser
 * Limited feature set
 
-## Do you support Deno or Bun?
+## Do you support Deno or Bun? Yes! 🎉 
 
 > [!NOTE]
 > While Deno and Bun should mostly "just work", they are not officially supported. Please open an issue if this is blocking you from enjoying SalamiVG.
+
+> [!IMPORTANT]
+> As of Deno v2.2.3 and Bun v1.2.4, SalamiVG works seamlessly with both runtimes. The below instructions might be necessary if you're using an older version of either runtime.
 
 The core library works with Deno or Bun, as it does not use any Node internals or npm dependencies. **_However_**, the `renderSvg()` function, which is used extensively in the documentation and examples, will **not** work with Deno or Bun. If you want to use this library with either runtime, you will need to write your own functions to write the SVG string to a file.
 
@@ -113,10 +116,6 @@ open my.svg
 ```
 
 Please open an issue if you'd like better Deno/Bun support.
-
-## Why is this written in JavaScript if TypeScript is a priority?
-
-TypeScript is used for typechecking the library, and generating type declaration files for all classes and functions. This improves the developer experience by providing type hints as documentation. However, the actual code is written in JavaScript with JSDocs. This was inspired by the SvelteKit team ([source 1](https://devclass.com/2023/05/11/typescript-is-not-worth-it-for-developing-libraries-says-svelte-author-as-team-switches-to-javascript-and-jsdoc/), [source 2](https://github.com/sveltejs/kit/discussions/4429)) and it provides a lot of benefits such as reducing build tooling and speeding up test execution. In addition, shipping human-readable JS files means that it's much easier for a library user to modify the files locally, which can be a great way to lead to experimentation and PRs!
 
 ## I'd love to contribute to SalamiVG! How can I do that?
 
