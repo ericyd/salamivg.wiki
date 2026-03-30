@@ -80,9 +80,10 @@ The core library works with Deno or Bun, as it does not use any Node internals o
 // sketch.js
 import { svg } from 'https://github.com/ericyd/salamivg/raw/main/lib/index.js'
 
-const drawing = svg({ width: 100, height: 100 }, it => {
+const result = await svg({ width: 100, height: 100 }, async (it) => {
   it.circle({ x: 50, y: 50, radius: 50, fill: '#c55' })
-}).render()
+})
+const drawing = result.render()
 
 await Deno.writeTextFile("my.svg", drawing);
 ```
@@ -100,11 +101,12 @@ open my.svg
 // sketch.js
 import { svg } from '@salamivg/core'
 
-const drawing = svg({ width: 100, height: 100 }, it => {
+const result = await svg({ width: 100, height: 100 }, async (it) => {
   it.circle({ x: 50, y: 50, radius: 50, fill: '#c55' })
-}).render()
+})
+const drawing = result.render()
 
-await Bun.write('my.svg', drawing);
+await Bun.write('my.svg', drawing)
 ```
 
 Then run
